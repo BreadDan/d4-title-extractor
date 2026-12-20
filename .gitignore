@@ -1,0 +1,20 @@
+# 视频与临时调试产物（避免提交大文件）
+*.mp4
+*.mkv
+*.mov
+_debug/
+_review/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Excel 临时锁文件
+~$*
+
+# 敏感凭证（防误提交）
+*token*.txt
+*TOKEN*.txt
+.env
